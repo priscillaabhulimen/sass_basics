@@ -1,0 +1,11 @@
+@import "./variables";
+@import "./mixins";
+
+body {
+    background-color: $primary;
+}
+
+p {
+    @include pararagraphDecoration;
+    color: $text-color;
+}
