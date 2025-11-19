@@ -6,6 +6,6 @@ body {
 }
 
 p {
-    @include pararagraphDecoration;
+    @include pararagraphDecoration(bold);
     color: $text-color;
 }

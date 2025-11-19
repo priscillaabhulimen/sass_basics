@@ -1,0 +1,5 @@
+@import "./variables";
+
+@function getWeight($key) {
+    @return map-get($font-weight, $key);
+}

@@ -1,5 +1,7 @@
-@mixin pararagraphDecoration {
-    font-weight: 700;
+@import "./functions";
+
+@mixin pararagraphDecoration($font-weight) {
+    font-weight: getWeight($font-weight);
     font-size: 16px;
     text-align: left;
 }
